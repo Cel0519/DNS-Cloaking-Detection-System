@@ -1,0 +1,5 @@
+dnspython
+pandas
+numpy
+scikit-learn
+elasticsearch
