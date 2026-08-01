@@ -1,0 +1,4 @@
+Domain,DNS_Server,DNS_IP,Response_IP
+example.com,GoogleDNS,8.8.8.8,'Resolver' object has no attribute 'resolve'
+example.com,CloudflareDNS,1.1.1.1,'Resolver' object has no attribute 'resolve'
+example.com,Quad9DNS,9.9.9.9,'Resolver' object has no attribute 'resolve'
